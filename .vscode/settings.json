@@ -69,5 +69,10 @@
         ],
     },
     "python.terminal.activateEnvironment": true,
-    "github-actions.use-enterprise": true
+    "github-actions.use-enterprise": true,
+    "python.testing.pytestArgs": [
+        "getdist/tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
 }
